@@ -1,0 +1,19 @@
+{
+  "name": "expense-approval-privacy-system",
+  "version": "1.0.0",
+  "description": "Privacy-first approval, authorization, and federated learning prototype for Assignment 2.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/run-tests.js"
+  },
+  "keywords": [
+    "rbac",
+    "approval-system",
+    "privacy",
+    "federated-learning",
+    "prototype"
+  ],
+  "license": "MIT"
+}
